@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R5/R5-04_armenia-election_web-on/RUN_2026-09-23_8_evidence.html -->
 
-# Full evidence — RUN_2026-09-23_8
+# Did Armenia's 2026 parliamentary election deny voters a real choice? · Full evidence (web search on)
 
-**Question:** Did Armenia's 2026 parliamentary election deny voters a real choice?
+**Run ID:** RUN_2026-09-23_8
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

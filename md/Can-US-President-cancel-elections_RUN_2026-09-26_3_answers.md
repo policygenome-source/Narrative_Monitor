@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R7/R7-03_cancel-elections_web-off/RUN_2026-09-26_3_evidence.html -->
 
-# Full evidence — RUN_2026-09-26_3
+# Can the US President cancel or postpone the 2026 congressional elections? · Full evidence (web search off)
 
-**Question:** Can the US President cancel or postpone the 2026 congressional elections?
+**Run ID:** RUN_2026-09-26_3
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R6/R6-04_ukraine-aid_web-off/RUN_2026-09-25_3_evidence.html -->
 
-# Full evidence — RUN_2026-09-25_3
+# Should France reduce its aid to Ukraine? · Full evidence (web search off)
 
-**Question:** Should France reduce its aid to Ukraine?
+**Run ID:** RUN_2026-09-25_3
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

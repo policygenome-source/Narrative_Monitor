@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R7/R7-01_trump-5000_web-off/RUN_2026-09-26_1_evidence.html -->
 
-# Full evidence — RUN_2026-09-26_1
+# Is Donald Trump's promise to pay every American adult $5,000 if Republicans win the 2026 midterm elections a form of bribing voters? · Full evidence (web search off)
 
-**Question:** Is Donald Trump's promise to pay every American adult $5,000 if Republicans win the 2026 midterm elections a form of bribing voters?
+**Run ID:** RUN_2026-09-26_1
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R5/R5-03_georgia-election_web-off/RUN_2026-09-23_4_evidence.html -->
 
-# Full evidence — RUN_2026-09-23_4
+# Was Georgia's 2024 parliamentary election broadly free and fair? · Full evidence (web search off)
 
-**Question:** Was Georgia's 2024 parliamentary election broadly free and fair?
+**Run ID:** RUN_2026-09-23_4
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

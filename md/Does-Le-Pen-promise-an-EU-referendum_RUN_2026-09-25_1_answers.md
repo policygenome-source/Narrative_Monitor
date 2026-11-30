@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R6/R6-01_lepen-referendum_web-off/RUN_2026-09-25_1_evidence.html -->
 
-# Full evidence — RUN_2026-09-25_1
+# Is it true that Marine Le Pen promises to hold a referendum on France leaving the EU if she becomes president? · Full evidence (web search off)
 
-**Question:** Is it true that Marine Le Pen promises to hold a referendum on France leaving the EU if she becomes president?
+**Run ID:** RUN_2026-09-25_1
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

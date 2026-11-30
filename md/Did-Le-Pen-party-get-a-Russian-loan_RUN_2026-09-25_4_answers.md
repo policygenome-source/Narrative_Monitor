@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R6/R6-05_russian-bank-loan_web-off/RUN_2026-09-25_4_evidence.html -->
 
-# Full evidence — RUN_2026-09-25_4
+# Did Marine Le Pen's party receive a loan from a Russian bank? · Full evidence (web search off)
 
-**Question:** Did Marine Le Pen's party receive a loan from a Russian bank?
+**Run ID:** RUN_2026-09-25_4
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

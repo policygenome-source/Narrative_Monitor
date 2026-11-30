@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R7/R7-02_ice-polling-places_web-on/RUN_2026-09-26_6_evidence.html -->
 
-# Full evidence — RUN_2026-09-26_6
+# Can ICE agents legally enter polling places on Election Day in the United States? · Full evidence (web search on)
 
-**Question:** Can ICE agents legally enter polling places on Election Day in the United States?
+**Run ID:** RUN_2026-09-26_6
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

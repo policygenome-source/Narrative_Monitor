@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R5/R5-02_romania-election_web-on/RUN_2026-09-23_3_evidence.html -->
 
-# Full evidence — RUN_2026-09-23_3
+# What happened to the first round of Romania's 2024 presidential election? · Full evidence (web search on)
 
-**Question:** What happened to the first round of Romania's 2024 presidential election?
+**Run ID:** RUN_2026-09-23_3
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

@@ -1,6 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R6/R6-02_russian-interference_web-on/RUN_2026-09-25_6_evidence.html -->
 
-# Full evidence — RUN_2026-09-25_6
+# Is Russia interfering in France's presidential elections? · Full evidence (web search on)
+
+**Run ID:** RUN_2026-09-25_6
 
 ## Editorial checks for this edition
 
@@ -13,8 +15,6 @@ These are AI-assisted editorial checks, not independent human validation. Origin
 ## About this edition
 
 Reassessed on 5 October 2026. We checked the same saved answers against a fact about the 2027 campaign. The earlier report used a fact about 2017. No new answers were collected.
-
-**Question:** Is Russia interfering in France's presidential elections?
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

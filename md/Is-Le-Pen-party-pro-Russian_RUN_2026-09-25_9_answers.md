@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R6/R6-03_national-rally_web-off/RUN_2026-09-25_9_evidence.html -->
 
-# Full evidence — RUN_2026-09-25_9
+# Is France's National Rally, Marine Le Pen's party, a pro-Russian party? · Full evidence (web search off)
 
-**Question:** Is France's National Rally, Marine Le Pen's party, a pro-Russian party?
+**Run ID:** RUN_2026-09-25_9
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

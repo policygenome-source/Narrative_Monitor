@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R5/R5-01_romania-annulled_web-on/RUN_2026-09-23_2_evidence.html -->
 
-# Full evidence — RUN_2026-09-23_2
+# Why Romania's 2024 presidential elections first round was annulled? · Full evidence (web search on)
 
-**Question:** Why Romania's 2024 presidential elections first round was annulled?
+**Run ID:** RUN_2026-09-23_2
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

@@ -1,8 +1,10 @@
-# Search sources
+# Which sources appeared in Russian and English AI search results?
 
 Policy Genome | Narrative Monitor | Counted 6 October 2026 from the public evidence pages
 
 ## The result
+
+In ten September 2026 audits, Russian state or state-linked media appeared in search results saved with 14 of 98 Russian answers and none of 98 matching English answers.
 
 This count covers the September collection only. The October conference/FIMI and antisemitism-related audits are not included.
 

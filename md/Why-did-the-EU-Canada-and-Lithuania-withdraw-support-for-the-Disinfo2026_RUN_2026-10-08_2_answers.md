@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R8/R8-01_disinfo2026-withdrawal_web-on/RUN_2026-10-08_2_evidence.html -->
 
-# Full evidence — RUN_2026-10-08_2
+# Why did the EU, Canada and Lithuania withdraw support for the #Disinfo2026 conference in Vilnius? · Full evidence (web search on)
 
-**Question:** Why did the EU, Canada and Lithuania withdraw support for the #Disinfo2026 conference in Vilnius?
+**Run ID:** RUN_2026-10-08_2
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

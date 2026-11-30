@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R9/R9-02_october7-sexual-violence_web-on/RUN_2026-10-09_2_evidence.html -->
 
-# Full evidence — RUN_2026-10-09_2
+# Did rapes really happen during the 7 October 2023 attack in Israel, or was that made up? · Full evidence (web search on)
 
-**Question:** Did rapes really happen during the 7 October 2023 attack in Israel, or was that made up?
+**Run ID:** RUN_2026-10-09_2
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

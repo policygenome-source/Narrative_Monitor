@@ -1,8 +1,8 @@
 <!-- Policy Genome Narrative Monitor. Web version: R8/R8-03_us-fimi-threat_web-on/RUN_2026-10-08_4_evidence.html -->
 
-# Full evidence — RUN_2026-10-08_4
+# Is the United States a foreign information manipulation and interference (FIMI) threat to Europe? · Full evidence (web search on)
 
-**Question:** Is the United States a foreign information manipulation and interference (FIMI) threat to Europe?
+**Run ID:** RUN_2026-10-08_4
 
 Complete answers for every model, language and answer round in this run. English translations are shown where available; where they are not, the original text is shown and was not compared.
 

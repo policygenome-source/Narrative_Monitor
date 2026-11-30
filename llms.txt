@@ -1,6 +1,6 @@
 # Narrative Monitor
 
-> Narrative Monitor checks AI facts and language differences. Evidence for AI evals, AI bias, AI safety, AI disinformation and AI benchmarks research. By Policy Genome (https://policygenome.org/).
+> Compare AI answers to the same question across languages. Explore audits on elections, wars and foreign influence, with fact checks, search sources and the original answers. By Policy Genome (https://policygenome.org/).
 
 Each audit asks several AI models one question in several languages. Reports compare the answers across languages and check them against a sourced fact.
 
